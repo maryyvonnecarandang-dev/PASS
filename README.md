@@ -22,7 +22,7 @@
 
 ---
 
-## Overview
+## Project Overview
 
 What if a pedestrian crossing could detect approaching vehicles, estimate when they would arrive, and respond to changing road conditions?
 
